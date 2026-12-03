@@ -24,7 +24,7 @@ Crio sites, sistemas e apps usando programação e inteligência artificial.</p>
 | **[Cortador Play](https://cortadorplay.github.io)** | App para Windows que transforma vídeos e lives em cortes verticais para TikTok, Reels e Shorts | Python · .exe |
 | **[Site de serviços JC.dev](https://jhonatan-slv.github.io)** | Site responsivo com catálogo filtrável de 10 modelos de sites e contato pelo WhatsApp | HTML · CSS · JavaScript |
 | **[Banco de dados SuperMais](https://github.com/Jhonatan-slv/sistema-supermais)** | Modelagem e implementação de banco para vendas, estoque e fidelização de supermercado | MySQL · SQL · brModelo |
-| [**Laboratório de servidor web**](https://github.com/Jhonatan-slv/webhost-lab) | Servidor web em VM: Hyper-V, Windows Server, site no IIS e banco MySQL (em andamento) | Windows Server · IIS · MySQL |
+| [**Laboratório de servidor web**](https://github.com/Jhonatan-slv/webhost-lab) | Servidor web em VM: Hyper-V, Windows Server, site no IIS e banco MySQL | Windows Server · IIS · MySQL |
 | **OrçaJá** *(em desenvolvimento)* | App de orçamentos para autônomos, planejado para a Play Store | App Android |
 
 ### 🛠️ Tecnologias
